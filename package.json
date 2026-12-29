@@ -1,0 +1,14 @@
+{
+  "name": "mostafa-eltaweel-portfolio",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node tests/verify-site.mjs",
+    "test": "node tests/verify-site.mjs"
+  }
+}

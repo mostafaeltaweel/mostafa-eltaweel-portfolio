@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+
+  <link rel="icon" type="image/png" href="{{LOGO}}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:image" content="{{OG_IMAGE}}">
+  <meta property="og:url" content="{{SITE_URL}}">
+  <link rel="canonical" href="{{SITE_URL}}">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{TITLE}}">
+  <meta name="twitter:description" content="{{DESCRIPTION}}">
+  <meta name="twitter:image" content="{{OG_IMAGE}}">
+
+  <link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#projects" data-i18n="skipLink">Skip to main content</a>
+
+  <div class="light-rays-fixed" aria-hidden="true">
+    <div class="light-ray-cone"></div>
+    <div class="light-ray-secondary"></div>
+  </div>
+
+  <!-- 1. NAVIGATION -->
+  <header class="site-nav" id="site-nav">
+    <div class="container nav-inner">
+      <a href="#" class="nav-brand" aria-label="{{NAME}} Home">
+        <div class="nav-emblem">
+          <img src="{{LOGO}}" alt="{{NAME}} Calligraphy Emblem">
+        </div>
+        <span data-i18n="name">{{NAME}}</span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#deliver" data-i18n="navServices">Services</a></li>
+          <li><a href="#projects" data-i18n="navProjects">AI Products</a></li>
+          <li><a href="#enterprise-builds" data-i18n="navEnterprise">SaaS &amp; BI</a></li>
+          <li><a href="#experience" data-i18n="navExperience">Experience</a></li>
+          <li><a href="#education" data-i18n="navCredentials">Credentials</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right-controls">
+        <button type="button" class="btn-lang-toggle" id="lang-toggle" aria-label="Switch language to Arabic" aria-pressed="false">
+          <span class="lang-opt active" data-lang-opt="en">EN</span>
+          <span class="lang-sep">|</span>
+          <span class="lang-opt" data-lang-opt="ar">عربي</span>
+        </button>
+
+        <div class="nav-actions">
+          <a href="{{RESUME}}" download class="btn-nav-glass">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-i18n="navResume">Resume (PDF)</span>
+          </a>
+          <a href="{{WHATSAPP_PREFILL}}" target="_blank" rel="noopener noreferrer" class="btn-nav-whatsapp">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg>
+            <span data-i18n="navWhatsapp">WhatsApp</span>
+          </a>
+        </div>
+
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO (5-SECOND EXECUTIVE IMPRESSION) -->
+    <section class="hero-minimal" id="hero">
+      <div class="container hero-content">
+        <div class="hero-avatar-container" id="hero-avatar-container">
+          <div class="hero-avatar-ring" id="hero-avatar-ring" tabindex="0" role="button" aria-label="{{NAME}} profile photo">
+            <img src="{{PORTRAIT}}" alt="{{NAME}} — AI Engineer" class="hero-avatar-img" id="hero-avatar-img">
+          </div>
+        </div>
+
+        <p class="hero-greeting" data-i18n="heroGreeting">Hi, I am</p>
+        <h1 class="hero-name" data-i18n="name">{{NAME}}</h1>
+        <h2 class="hero-role" data-i18n="headline">{{HEADLINE}}</h2>
+        <p class="hero-bio" data-i18n-html="heroBio">{{HERO_BIO}}</p>
+
+        <div class="hero-proof-strip" aria-label="Key proof points">
+          {{HERO_METRICS}}
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn-primary-pill">
+            <span data-i18n="heroViewWork">View Live Work</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="{{RESUME}}" download class="btn-nav-glass" style="padding:0.85rem 1.4rem;font-size:0.93rem;">
+            <span data-i18n="heroDownloadCv">Download CV</span>
+          </a>
+        </div>
+
+        <div class="hero-tiles-row compact-tiles">
+          <a href="mailto:{{EMAIL}}" class="mini-social" title="Send Email" data-i18n="socialEmail">Email</a>
+          <a href="{{WHATSAPP}}" target="_blank" rel="noopener noreferrer" class="mini-social" title="WhatsApp" data-i18n="socialWhatsapp">WhatsApp</a>
+          <a href="{{LINKEDIN}}" target="_blank" rel="noopener noreferrer" class="mini-social" title="LinkedIn" data-i18n="socialLinkedin">LinkedIn</a>
+          <a href="{{GITHUB}}" target="_blank" rel="noopener noreferrer" class="mini-social" title="GitHub" data-i18n="socialGithub">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WHAT I DELIVER (UNIFIED ABOUT + STACK FOR CEO/HR) -->
+    <section class="section-wrapper" id="deliver">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="servicesTag">Business Value</span>
+          <h2 class="section-title" data-i18n="servicesTitle">What I Build for Teams</h2>
+          <p class="section-desc" data-i18n="servicesDesc">Clear, reliable systems designed for real users — never fragile demos.</p>
+        </div>
+        <div class="deliver-grid">
+          {{SERVICES}}
+        </div>
+      </div>
+      <div class="mq-skills" dir="ltr" style="margin-top:3rem;">
+        <div class="mq-skills-track">
+          {{MARQUEE}}
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TIER 1: LIVE AI PRODUCTS & AUTOMATION -->
+    <section class="section-wrapper" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="projectsTag">Featured AI Work</span>
+          <h2 class="section-title" data-i18n="projectsTitle">Live AI Products &amp; Automation</h2>
+          <p class="section-desc" data-i18n-html="projectsDesc">Click any live demo to try it yourself, or open <strong>Details</strong> for full architecture &amp; test metrics.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter AI projects">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">All AI Work ({{CORE_COUNT}})</button>
+          <button type="button" class="filter-btn" data-filter="agentic" data-i18n="filterAgentic">AI Agents &amp; RAG</button>
+          <button type="button" class="filter-btn" data-filter="cv-ml" data-i18n="filterCv">Deep Learning &amp; CV</button>
+        </div>
+
+        <div class="projects-grid">
+          {{CORE_PROJECTS}}
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TIER 2: ENTERPRISE SAAS, ANALYTICS & PRODUCT BUILDS -->
+    <section class="section-wrapper enterprise-section" id="enterprise-builds">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="enterpriseTag">Production Depth</span>
+          <h2 class="section-title" data-i18n="enterpriseTitle">Enterprise SaaS, Analytics &amp; Product</h2>
+          <p class="section-desc" data-i18n="enterpriseDesc">Proven software engineering, database design, and Microsoft-certified BI beyond standalone AI apps.</p>
+        </div>
+
+        <div class="enterprise-grid">
+          {{ENTERPRISE_PROJECTS}}
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EXPERIENCE & CREDENTIALS -->
+    <section class="section-wrapper" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="expTag">Background</span>
+          <h2 class="section-title" data-i18n="expTitle">Experience &amp; Credentials</h2>
+          <p class="section-desc" data-i18n="expDesc">AI engineering, multi-tenant SaaS, ERP troubleshooting, and verified Microsoft, Google &amp; IBM credentials.</p>
+        </div>
+        <div class="timeline-peaceful">
+          {{EXPERIENCE}}
+        </div>
+        <div id="education" class="credentials-subhead">
+          <h3 data-i18n="eduHeading">Licenses, Certifications &amp; Education</h3>
+        </div>
+        <div class="edu-cert-grid">
+          {{CREDENTIALS}}
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. DIRECT CONTACT -->
+    <section class="contact-section-minimal" id="contact">
+      <div class="container">
+        <div class="contact-card-peaceful">
+          <span class="section-tag" data-i18n="contactTag">Let's Talk</span>
+          <h2 class="section-title" data-i18n="contactTitle">Need an AI Engineer Who Ships?</h2>
+          <p class="section-desc" style="max-width:560px;margin:0 auto;" data-i18n-html="contactDesc">
+            Available for <strong>AI Engineering, Agentic AI, RAG &amp; Python Automation</strong> roles — {{LOCATION}}.
+          </p>
+          <div class="contact-actions-row">
+            <a href="{{WHATSAPP_PREFILL}}" target="_blank" rel="noopener noreferrer" class="btn-primary-pill">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg>
+              <span data-i18n="contactWhatsapp">Chat on WhatsApp</span>
+            </a>
+            <a href="mailto:{{EMAIL}}" class="btn-nav-glass" style="padding:0.85rem 1.75rem;font-size:0.95rem;" dir="ltr">
+              {{EMAIL}}
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer-minimal">
+    <div class="container">
+      <div class="footer-emblem">
+        <img src="{{LOGO}}" alt="{{NAME}} Calligraphy Emblem">
+      </div>
+      <p class="footer-copy" data-i18n="footerCopy">&copy; 2026 {{NAME}} — {{HEADLINE}}.</p>
+    </div>
+  </footer>
+
+  <!-- VIDEO MODAL -->
+  <div class="modal-overlay" id="video-modal" role="dialog" aria-modal="true" aria-label="Project Video Walkthrough">
+    <div class="modal-box">
+      <button type="button" class="modal-close-btn" id="video-modal-close" aria-label="Close Video Modal">✕</button>
+      <h3 id="video-modal-title" style="font-size:1.3rem;font-weight:700;color:#fff;">Project Walkthrough</h3>
+      <div class="video-container">
+        <video id="modal-video-player" controls preload="metadata"></video>
+      </div>
+      <p id="video-modal-desc" style="font-size:0.88rem;color:var(--text-muted);"></p>
+    </div>
+  </div>
+
+  <!-- CASE STUDY MODAL (5-STEP EXECUTIVE PITCH) -->
+  <div class="modal-overlay" id="case-modal" role="dialog" aria-modal="true" aria-label="Case Study Business Value Pitch">
+    <div class="modal-box pitch-modal-box">
+      <div class="pitch-modal-head">
+        <span id="case-category" class="pitch-category"></span>
+        <div class="modal-top-controls">
+          <button type="button" class="btn-lang-toggle btn-modal-lang" id="case-lang-toggle" aria-label="Switch language to Arabic" aria-pressed="false">
+            <span class="lang-opt active" data-lang-opt="en">EN</span>
+            <span class="lang-sep">|</span>
+            <span class="lang-opt" data-lang-opt="ar">عربي</span>
+          </button>
+          <button type="button" class="modal-close-btn modal-close-inline" id="case-modal-close" aria-label="Close Case Study Modal">✕</button>
+        </div>
+      </div>
+      <h3 id="case-title" class="pitch-title"></h3>
+
+      <div class="pitch-hook">
+        <span class="pitch-label" data-i18n="pitchHook">Hook</span>
+        <p id="case-hook"></p>
+      </div>
+
+      <div class="pitch-grid">
+        <div class="pitch-card">
+          <span class="pitch-label" data-i18n="pitchProblem">01 · Problem</span>
+          <p id="case-problem"></p>
+        </div>
+        <div class="pitch-card">
+          <span class="pitch-label" data-i18n="pitchSolution">02 · Solution</span>
+          <p id="case-solution"></p>
+        </div>
+        <div class="pitch-card pitch-value">
+          <span class="pitch-label" data-i18n="pitchValue">03 · Business Value &amp; How It Pays Back</span>
+          <p id="case-value"></p>
+        </div>
+        <div class="pitch-card pitch-cta">
+          <span class="pitch-label" data-i18n="pitchCta">04 · Next Step (CTA)</span>
+          <p id="case-cta"></p>
+        </div>
+      </div>
+
+      <div class="pitch-proof-strip">
+        <h4 data-i18n="pitchProof">Verified Metrics &amp; Scope Limits</h4>
+        <p id="case-outcome"></p>
+      </div>
+
+      <div id="case-links" class="pitch-links"></div>
+    </div>
+  </div>
+
+  <script id="portfolio-data" type="application/json">{{PORTFOLIO_DATA_JSON}}</script>
+  <script src="src/scripts/main.js"></script>
+</body>
+</html>

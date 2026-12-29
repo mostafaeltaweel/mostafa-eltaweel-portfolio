@@ -1,0 +1,702 @@
+[
+  {
+    "id": "foodwise-ai",
+    "visible": true,
+    "tier": "core",
+    "featured": true,
+    "eyebrow": "Flagship · Live AI Product",
+    "impactBadge": "315 Tests · 10/10 RAG Evals",
+    "title": "FoodWise AI — Smart Grocery Copilot",
+    "summary": "A live Arabic/English AI app that tracks pantry expiry, respects family allergies, and plans meals using real Egyptian pack prices — with zero hallucinated math or unsafe suggestions.",
+    "image": "assets/images/projects/foodwise-ai.png",
+    "imageAlt": "FoodWise AI smart grocery copilot showcase",
+    "tech": [
+      "LangGraph",
+      "pgvector RAG",
+      "FastAPI",
+      "React PWA"
+    ],
+    "actions": [
+      {
+        "label": "Live Demo ↗",
+        "url": "https://foodwise.mostafa-eltaweel000.workers.dev",
+        "primary": true,
+        "external": true
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mostafaeltaweel/foodwise",
+        "external": true
+      },
+      {
+        "label": "Details",
+        "action": "case"
+      }
+    ],
+    "caseStudy": {
+      "category": "Agentic AI · Hybrid RAG · Full-Stack Production",
+      "problem": "Egyptian households manage pantry expiry dates, family allergens, Arabic/English product names, and tight pack-level budgets. Generic LLM chatbots routinely hallucinate prices, guess unit conversions, or suggest unsafe ingredients.",
+      "approach": "Architected a modular monolith uniting a bilingual (AR/EN, RTL/LTR) React + TypeScript PWA on Cloudflare Workers, a thin FastAPI + Pydantic v2 backend on Render Docker, and Supabase PostgreSQL 17 with pgvector HNSW + Full-Text Search Hybrid RAG. A single lean LangGraph workflow mixes deterministic SQL/Python steps with Gemini Structured Outputs and zero LLM math (Decimal/NUMERIC only). Enforced dual-level 5-state fail-closed allergen safety, derived expiry (fn_derive_expiry_status), and 50/50 RLS tables with security_invoker views.",
+      "outcome": "Live verified metrics: 315 passed backend unit/API tests (0 failed), 10/10 RAG & safety evals (Recall@5 = 1.0000, MRR@10 = 0.9333, Citation Accuracy = 1.0000, 0 allergen/expiry/price violations), 160 embedded recipes, 388/388 Arabic-localized ingredients (114 Egyptian arz aliases), 1,343 allergen mappings, and 1,208 USDA FoodKeeper storage rules. Scope note: single flagship Cairo store catalog (30 offers); payment gateway & dispatch driver GPS remain on the roadmap.",
+      "links": [
+        {
+          "label": "Launch Live App",
+          "url": "https://foodwise.mostafa-eltaweel000.workers.dev",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "GitHub Repository",
+          "url": "https://github.com/mostafaeltaweel/foodwise",
+          "external": true
+        },
+        {
+          "label": "API Health Check",
+          "url": "https://foodwise-djb1.onrender.com/health",
+          "external": true
+        }
+      ],
+      "pitch": {
+        "hook": "Stop losing grocery customers to generic AI chatbots that invent prices and miss food allergies.",
+        "problem": "Shoppers hesitate to order online when meal apps ignore what is expiring at home, guess pack prices, or suggest unsafe allergens across Arabic and English names.",
+        "solution": "FoodWise AI pairs a Lean LangGraph assistant with Hybrid RAG (pgvector + SQL), real pack-level pricing, fail-closed 5-state allergen checks, and live pantry expiry tracking.",
+        "value": "Drives higher cart confidence, repeat grocery orders, and lower support refunds — turning your product catalog into a safe bilingual shopping copilot (ready to monetize via subscriptions, affiliate baskets, or B2B white-label licensing).",
+        "cta": "Try the live app now, or message me on WhatsApp to adapt this safe RAG blueprint to your retail or e-commerce catalog."
+      }
+    },
+    "ar": {
+      "eyebrow": "المشروع الرئيسي · منتج AI لايف",
+      "impactBadge": "315 اختبار · 10/10 RAG Evals",
+      "title": "FoodWise AI — مساعد البقالة والوجبات الذكي",
+      "summary": "تطبيق AI حي بالعربي والإنجليزي يتابع صلاحية الأطعمة، يحترم حساسيات العائلة، ويخطط الوجبات بأسعار العبوات المصرية الحقيقية بدون أخطاء حسابية أو اقتراحات غير آمنة.",
+      "category": "وكلاء الذكاء الاصطناعي · Hybrid RAG · إنتاج كامل",
+      "outcome": "نتائج حقيقية موثقة: 315 اختبار backend ناجح (0 فشل)، 10/10 في تقييمات RAG والسلامة (Recall@5 = 1.0000، MRR@10 = 0.9333، دقة الاستشهاد = 1.0000، صفر مخالفات حساسية/صلاحية/سعر)، 160 وصفة مضمّنة، 388/388 مكوّن مترجم للعربية (مع 114 مصطلح مصري)، 1,343 ربط حساسية، و1,208 قاعدة حفظ USDA. حدود النطاق: كتالوج متجر واحد في القاهرة (30 عرضاً)؛ بوابة الدفع وتتبع المندوب ما زالا في خارطة الطريق.",
+      "pitch": {
+        "hook": "توقّف عن خسارة عملاء البقالة بسبب شات بوتات عامة تختلق الأسعار وتتجاهل حساسية الطعام.",
+        "problem": "العميل يتردد في الطلب أونلاين عندما تتجاهل تطبيقات الوجبات ما سيُستهلك قريباً في البيت، أو تخمّن الأسعار، أو تقترح مكونات خطيرة بين الأسماء العربية والإنجليزية.",
+        "solution": "يجمع FoodWise AI بين مساعد LangGraph خفيف وHybrid RAG (pgvector + SQL) مع أسعار عبوات حقيقية وفحص حساسية من 5 حالات (fail-closed) وتتبع مباشر لتواريخ الصلاحية.",
+        "value": "يرفع ثقة العميل في السلة ويزيد تكرار الطلبات ويقلل مرتجعات الدعم — محوِّلاً كتالوج متجرك إلى مساعد تسوق آمن ثنائي اللغة (قابل للتسييل عبر الاشتراكات أو سلال العمولة أو الترخيص لشركات أخرى B2B).",
+        "cta": "جرّب التطبيق الحي الآن، أو تواصل معي على واتساب لتكييف نفس معمارية RAG الآمنة مع كتالوج متجرك."
+      }
+    }
+  },
+  {
+    "id": "job-fair-copilot",
+    "visible": true,
+    "tier": "core",
+    "featured": false,
+    "eyebrow": "Live Edge AI Assistant",
+    "impactBadge": "Cloudflare Edge · Zero-Crash",
+    "title": "Job Fair AI Recruiter Copilot",
+    "summary": "Recruiters scan a QR code and instantly ask questions about experience, projects, and fit in Arabic or English — with zero downtime even offline.",
+    "image": "assets/images/projects/job-fair-copilot.png",
+    "imageAlt": "Job Fair AI Recruiter Copilot device mockup",
+    "tech": [
+      "Cloudflare Workers",
+      "Gemini API",
+      "Streamlit",
+      "AR/EN"
+    ],
+    "actions": [
+      {
+        "label": "Live Demo ↗",
+        "url": "https://2baea7d7.job-fair-portfolio.pages.dev/",
+        "primary": true,
+        "external": true
+      },
+      {
+        "label": "Details",
+        "action": "case"
+      }
+    ],
+    "caseStudy": {
+      "category": "Edge LLM Proxy · Conversational Recruiter AI",
+      "problem": "At crowded job fairs, recruiters spend under 30 seconds scanning a CV or QR code. Static resumes cannot answer role-specific fit questions immediately in Arabic or English.",
+      "approach": "Built a dual-deployment interactive AI copilot: (1) a static edge-hosted portfolio on Cloudflare Pages backed by a serverless Worker proxy (/api/chat in _worker.js) that keeps Gemini API keys strictly server-side with CORS handling and grounded system prompts; (2) a full Streamlit Cloud companion (app.py) with bilingual knowledge-base grounding and deterministic Smart Fallback.",
+      "outcome": "Delivers instant, hallucination-free 2–4 sentence answers highlighting exact credentials, project outcomes, and CV downloads with zero downtime even if external API quota is unavailable. Scope note: prompt instructions strictly restrict answers to verified candidate facts.",
+      "links": [
+        {
+          "label": "Launch Live Cloudflare App",
+          "url": "https://2baea7d7.job-fair-portfolio.pages.dev/",
+          "external": true,
+          "primary": true
+        }
+      ],
+      "pitch": {
+        "hook": "Recruiters spend under 30 seconds scanning a CV — what if your brand or booth answered their exact questions instantly?",
+        "problem": "Static PDFs, QR flyers, and crowded landing pages fail to answer role-specific or product-specific visitor questions on the spot, causing high drop-off.",
+        "solution": "A zero-crash Cloudflare Edge AI assistant that keeps API keys server-side, answers strictly from verified facts in Arabic or English, and falls back gracefully offline.",
+        "value": "Captures more qualified leads at events and lowers first-response workload 24/7 — deployable at near-zero serverless hosting cost for talent portals, sales booths, or customer onboarding.",
+        "cta": "Open the live Cloudflare demo, or message me to ship a branded bilingual AI assistant on your domain in days."
+      }
+    },
+    "ar": {
+      "eyebrow": "مساعد AI على الحافة السحابية",
+      "impactBadge": "Cloudflare Edge · بلا توقف",
+      "title": "Job Fair AI — مساعد مسؤولي التوظيف",
+      "summary": "يمسح مسؤول التوظيف كود QR ويسأل فوراً عن الخبرة والمشاريع ومدى الملاءمة بالعربي أو الإنجليزي — بدون أي تعطل حتى دون اتصال.",
+      "category": "وسيط LLM على Cloudflare · مساعد توظيف تفاعلي",
+      "outcome": "يقدّم إجابات دقيقة من 2–4 جمل بدون هلوسة تعرض الشهادات ونتائج المشاريع وتحميل السيرة الذاتية مع استمرارية كاملة حتى عند نفاد حصة الـ API. حدود النطاق: الأوامر النظامية تحصر الردود في البيانات الموثقة فقط.",
+      "pitch": {
+        "hook": "مسؤول التوظيف يمنح السيرة الذاتية أقل من 30 ثانية — تخيل لو أجاب جناحك أو علامتك التجارية على أسئلته فوراً؟",
+        "problem": "ملفات PDF الثابتة والمنشورات التقليدية لا تجيب على أسئلة الزوار الخاصة بالوظيفة أو المنتج في اللحظة نفسها، مما يسبب ضياع فرص ثمينة.",
+        "solution": "مساعد AI على Cloudflare Edge لا يتوقف، يحفظ مفاتيح الـ API على السيرفر فقط، يجيب بدقة من بيانات موثقة بالعربي والإنجليزي، ويعمل بسلاسة مع نظام بديل آمن.",
+        "value": "يلتقط عملاء ومرشحين أكثر تأهيلاً في المعارض ويخفف عبء الرد الأول على مدار الساعة — بتكلفة استضافة سحابية شبه صفرية لبوابات التوظيف والمبيعات وخدمة العملاء.",
+        "cta": "افتح تجربة Cloudflare الحية، أو راسلني لإطلاق مساعد ذكي بهويتك التجارية على نطاقك خلال أيام."
+      }
+    }
+  },
+  {
+    "id": "ai-lead-system",
+    "visible": true,
+    "tier": "core",
+    "featured": false,
+    "eyebrow": "AI Sales Automation",
+    "impactBadge": "Hours → < 30s Response",
+    "title": "Autonomous AI Lead & CRM Agent",
+    "summary": "Automatically reads incoming Telegram, web form, and email leads, scores buying intent, logs clean CRM rows, and alerts sales reps on hot prospects.",
+    "image": "assets/images/projects/ai-lead-agent.png",
+    "imageAlt": "Autonomous AI Lead Qualification & CRM Agent workflow mockup",
+    "tech": [
+      "n8n",
+      "Groq Llama 3",
+      "JSON Schema",
+      "REST APIs"
+    ],
+    "actions": [
+      {
+        "label": "GitHub ↗",
+        "url": "https://github.com/mostafaeltaweel/ai-lead-qualification-agent",
+        "primary": true,
+        "external": true
+      },
+      {
+        "label": "Details",
+        "action": "case"
+      }
+    ],
+    "caseStudy": {
+      "category": "AI Agents & Workflow Automation",
+      "problem": "Inbound sales inquiries arriving via Telegram, web contact forms, and Gmail suffered from hours of manual qualification latency and inconsistent CRM notes.",
+      "approach": "Built a 4-pipeline n8n orchestrator (Telegram Assistant, Form Intake Webhook, Gmail Inbox Triage, and Daily Follow-Up Cron) integrated with Groq LLM API (Llama 3 70B). Enforces strict JSON Schema extraction for BANT intent, budget, urgency, and lead score, syncs normalized records to Google Sheets CRM, and pushes instant Telegram alerts for high-priority leads with human escalation on low-confidence inquiries.",
+      "outcome": "Slashed inbound qualification turnaround from hours to under 30 seconds while standardizing CRM intake fields. Scope note: packaged cleanly with workflow JSONs, prompts, schema CSV, and test cases; requires user-supplied Groq, Telegram, Gmail, and Google Sheets credentials on import.",
+      "links": [
+        {
+          "label": "GitHub Repository",
+          "url": "https://github.com/mostafaeltaweel/ai-lead-qualification-agent",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Download Workflow Pack (.zip)",
+          "url": "assets/downloads/ai-lead-automation-workflows.zip",
+          "download": true
+        }
+      ],
+      "pitch": {
+        "hook": "Every hour a warm lead waits for a reply, conversion probability drops sharply.",
+        "problem": "Inbound inquiries split across Telegram, web forms, and Gmail sit unread for hours and get copied inconsistently into spreadsheets or CRMs.",
+        "solution": "A 4-pipeline n8n + Groq (Llama 3) automation engine that qualifies intent with strict JSON schemas, logs clean CRM rows, and alerts sales reps only on hot prospects in under 30 seconds.",
+        "value": "Recovers lost revenue from slow follow-up and saves hours of manual triage every week — turning existing messaging channels into a faster, measurable sales pipeline without extra headcount.",
+        "cta": "Inspect the workflow pack on GitHub, or message me to wire this <30s lead engine directly into your CRM."
+      }
+    },
+    "ar": {
+      "eyebrow": "أتمتة المبيعات بالذكاء الاصطناعي",
+      "impactBadge": "من ساعات إلى < 30 ثانية",
+      "title": "وكيل تأهيل العملاء وCRM الذاتي",
+      "summary": "يقرأ تلقائياً رسائل تليجرام ونماذج الموقع والإيميل، يقيّم جدية الشراء، يسجل صفوف CRM نظيفة، وينبّه فريق المبيعات بالعملاء الجادين.",
+      "category": "وكلاء الذكاء الاصطناعي وأتمتة سير العمل",
+      "outcome": "قلّص زمن تأهيل الطلبات الواردة من ساعات إلى أقل من 30 ثانية مع توحيد بيانات الـ CRM. حدود النطاق: حزمة جاهزة بملفات JSON والـ prompts واختبارات الحالة؛ تتطلب إدخال مفاتيح Groq وTelegram وGmail وGoogle Sheets عند الاستيراد.",
+      "pitch": {
+        "hook": "كل ساعة ينتظر فيها العميل الجاد رداً، تقل فرص إغلاق الصفقة بشكل ملحوظ.",
+        "problem": "الاستفسارات الواردة من تليجرام ونماذج الموقع والإيميل تظل ساعات بلا قراءة وتُنسخ بشكل غير منتظم داخل جداول أو أنظمة CRM.",
+        "solution": "منظومة أتمتة من 4 مسارات عبر n8n وGroq (Llama 3) تقيّم نية العميل وفق JSON Schema صارم، تسجل البيانات منظمة في CRM، وتنبّه المبيعات فوراً للعملاء ذوي الأولوية خلال أقل من 30 ثانية.",
+        "value": "يستعيد الإيرادات الضائعة بسبب بطء المتابعة ويوفر ساعات من الفرز اليدوي أسبوعياً — محوِّلاً قنوات التواصل الحالية إلى خط مبيعات أسرع وأكثر قابلية للقياس بدون توظيف إضافي.",
+        "cta": "تصفّح حزمة الأتمتة على GitHub، أو راسلني لربط محرك التأهيل الفوري (<30 ثانية) مباشرة بنظام CRM الخاص بك."
+      }
+    }
+  },
+  {
+    "id": "electricity-theft",
+    "visible": true,
+    "tier": "core",
+    "featured": false,
+    "eyebrow": "Applied Deep Learning",
+    "impactBadge": "Live Streamlit App",
+    "title": "Electricity Theft Detection System",
+    "summary": "Scores smart-meter usage patterns with a hybrid CNN-LSTM model to help utility audit teams spot unusual consumption and prioritize field inspections.",
+    "image": "assets/images/projects/electricity-theft.png",
+    "imageAlt": "Electricity Theft Detection Dashboard",
+    "tech": [
+      "PyTorch",
+      "CNN-LSTM",
+      "Time-Series",
+      "Streamlit"
+    ],
+    "actions": [
+      {
+        "label": "Live Demo ↗",
+        "url": "https://theft-electric-detection-c.streamlit.app/",
+        "primary": true,
+        "external": true
+      },
+      {
+        "label": "Details",
+        "action": "case"
+      }
+    ],
+    "caseStudy": {
+      "category": "Applied Deep Learning & Time-Series",
+      "problem": "Electric utilities suffer significant non-technical losses from illegal meter bypassing where static rule thresholds miss subtle or intermittent tampering.",
+      "approach": "Engineered a dual-branch deep learning network combining a 2D-CNN (spatial daily consumption signatures) with an LSTM (sequential temporal anomalies) and engineered statistical features, packaged into an interactive Streamlit risk-scoring app.",
+      "outcome": "Interactive prototype converting raw smart-meter series into prioritized risk scores for human audit teams. Scope note: portfolio prototype trained on benchmark/simulated theft patterns; a risk score never constitutes legal proof of theft.",
+      "links": [
+        {
+          "label": "Launch Live Streamlit App",
+          "url": "https://theft-electric-detection-c.streamlit.app/",
+          "external": true,
+          "primary": true
+        }
+      ],
+      "pitch": {
+        "hook": "Non-technical power losses quietly drain utility revenue every single day.",
+        "problem": "Manual meter audits are expensive, and rigid threshold rules miss subtle or intermittent tampering buried inside massive time-series consumption data.",
+        "solution": "A hybrid CNN-LSTM deep learning app (built on the SGCC smart-meter dataset with Local-Average imputation and SMOTE balancing) that scores anomaly risk for field teams.",
+        "value": "Helps inspection teams focus costly site visits on the highest-risk meters first — raising audit efficiency and reducing preventable loss exposure while keeping human reviewers in control.",
+        "cta": "Test the live Streamlit scoring app, or reach out to adapt this anomaly-detection pipeline to your operational data."
+      }
+    },
+    "ar": {
+      "eyebrow": "التعلّم العميق التطبيقي",
+      "impactBadge": "تطبيق Streamlit لايف",
+      "title": "نظام كشف سرقة الكهرباء الذكي",
+      "summary": "يقيّم أنماط استهلاك العدادات الذكية بنموذج CNN-LSTM هجين لمساعدة فرق الفحص في اكتشاف الاستهلاك الشاذ وترتيب أولويات التفتيش الميداني.",
+      "category": "التعلّم العميق والسلاسل الزمنية",
+      "outcome": "نموذج تفاعلي يحوّل قراءات العدادات إلى درجات مخاطرة مرتّبة لفرق المراجعة البشرية. حدود النطاق: نموذج أولي مدرَّب على بيانات معيارية/محاكاة؛ درجة المخاطرة لا تمثّل إثباتاً قانونياً للسرقة بمفردها.",
+      "pitch": {
+        "hook": "الفاقد غير الفني في الكهرباء يستنزف إيرادات شركات المرافق يومياً بصمت.",
+        "problem": "التفتيش الميداني اليدوي مكلف، والقواعد الثابتة تفوّت أنماط التلاعب المتقطع أو الخفي داخل كميات ضخمة من قراءات السلاسل الزمنية.",
+        "solution": "تطبيق تعلّم عميق هجين (CNN-LSTM على مجموعة بيانات SGCC مع معالجة القيم المفقودة بـ Local-Average وموازنة SMOTE) يمنح فرق التفتيش درجة مخاطرة واضحة.",
+        "value": "يساعد فرق الفحص على توجيه الزيارات الميدانية المكلفة للعدادات الأعلى خطورة أولاً — مما يرفع كفاءة المراجعة ويقلل التعرض للخسائر مع إبقاء القرار بيد المراجع البشري.",
+        "cta": "جرّب تطبيق التقييم المباشر على Streamlit، أو تواصل معي لتطبيق نفس منظومة كشف الشذوذ على بيانات عملياتك."
+      }
+    }
+  },
+  {
+    "id": "emolens",
+    "visible": true,
+    "tier": "core",
+    "featured": false,
+    "eyebrow": "Computer Vision",
+    "impactBadge": "Live Webcam · <45ms",
+    "title": "EmoLens — Facial Emotion Recognition",
+    "summary": "Real-time facial expression detector supporting photo uploads, video, and live webcam streams in under 45ms per frame with calibrated confidence.",
+    "image": "assets/images/projects/emolens.jpg",
+    "imageAlt": "EmoLens Facial Emotion Recognition",
+    "video": "assets/videos/emolens-demo.mp4",
+    "previewVideo": "assets/videos/emolens-demo.mp4",
+    "previewVideoPosition": "center 0%",
+    "previewBadge": "Live CV Inference · <45ms",
+    "tech": [
+      "EfficientNet-B3",
+      "CBAM",
+      "OpenCV",
+      "Streamlit"
+    ],
+    "actions": [
+      {
+        "label": "Live Demo ↗",
+        "url": "https://facial-emotion-recognition-m.streamlit.app/",
+        "primary": true,
+        "external": true
+      },
+      {
+        "label": "Full Video",
+        "action": "video",
+        "videoSrc": "assets/videos/emolens-demo.mp4"
+      },
+      {
+        "label": "Details",
+        "action": "case"
+      }
+    ],
+    "caseStudy": {
+      "category": "Computer Vision & Deep Learning",
+      "problem": "Recognizing subtle facial expressions across varying lighting, head tilts, and live webcam/video streams requires strong spatial attention and calibrated uncertainty.",
+      "approach": "Combined an EfficientNet-B3 backbone with Convolutional Block Attention Modules (CBAM), dataset deduplication, and temperature-scaled confidence calibration. Packaged multi-mode inference (image upload, webcam, video) inside Streamlit Cloud.",
+      "outcome": "Achieved sub-45ms real-time inference latency across 7 expression classes. Scope note: predicted expression labels do not prove internal emotional state; built strictly as a learning prototype, not a clinical or hiring assessment tool.",
+      "links": [
+        {
+          "label": "Launch Live Streamlit App",
+          "url": "https://facial-emotion-recognition-m.streamlit.app/",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Watch Full Demo Video",
+          "action": "video",
+          "videoSrc": "assets/videos/emolens-demo.mp4"
+        }
+      ],
+      "pitch": {
+        "hook": "Real-time visual feedback without expensive GPU servers or slow cloud round-trips.",
+        "problem": "Analyzing facial expressions across images, videos, and live webcams requires fast spatial attention and honest confidence calibration to stay usable.",
+        "solution": "EmoLens pairs EfficientNet-B3 + CBAM attention with temperature-scaled confidence calibration inside a lightweight multi-mode app running under 45ms per frame.",
+        "value": "Demonstrates deployable low-latency computer vision ready to be repurposed for product UX research, interactive kiosks, or media analytics (strictly scoped away from clinical or hiring decisions).",
+        "cta": "Watch the full live demo video or launch the Streamlit app, then message me to scope a custom CV pipeline."
+      }
+    },
+    "ar": {
+      "eyebrow": "الرؤية الحاسوبية",
+      "impactBadge": "كاميرا مباشرة · <45ms",
+      "title": "EmoLens — التعرّف على تعبيرات الوجه",
+      "summary": "كاشف تعبيرات وجه لحظي يدعم رفع الصور والفيديو والبث المباشر من الكاميرا في أقل من 45 مللي ثانية للإطار مع معايرة لنسبة الثقة.",
+      "category": "الرؤية الحاسوبية والتعلّم العميق",
+      "outcome": "حقق زمن استجابة لحظي أقل من 45ms عبر 7 فئات لتعبيرات الوجه. حدود النطاق: التسميات المتوقعة لا تثبت الحالة الشعورية الداخلية؛ بُني كمشروع تعليمي وتجريبي وليس أداة طبية أو لتقييم التوظيف.",
+      "pitch": {
+        "hook": "تحليل بصري لحظي بدون سيرفرات GPU باهظة أو تأخير سحابي بطيء.",
+        "problem": "التعرّف على تعبيرات الوجه عبر الصور والفيديو والبث الحي يتطلب انتباهاً مكانياً قوياً ومعايرة صادقة للثقة حتى يظل عملياً.",
+        "solution": "يدمج EmoLens شبكة EfficientNet-B3 مع وحدات الانتباه CBAM ومعايرة الثقة بـ Temperature Scaling داخل تطبيق متعدد الأوضاع يعمل بأقل من 45ms للإطار.",
+        "value": "يُثبت قدرة عملية على نشر نماذج رؤية حاسوبية منخفضة التأخير قابلة للتكييف في أبحاث تجربة المستخدم أو الأكشاك التفاعلية أو تحليلات الوسائط (بعيداً عن القرارات الطبية أو التوظيفية).",
+        "cta": "شاهد الفيديو الكامل أو افتح تطبيق Streamlit، ثم راسلني لمناقشة نظام رؤية حاسوبية مخصّص."
+      }
+    }
+  },
+  {
+    "id": "hms-pricing-engine",
+    "visible": true,
+    "tier": "enterprise",
+    "featured": false,
+    "eyebrow": "Enterprise SaaS · iTechPro",
+    "impactBadge": "62 Tables · Multi-Tenant",
+    "title": "HMS Hospitality SaaS (Pricing Engine)",
+    "summary": "Designed the financial pricing core for a multi-hotel SaaS platform — preventing overbooking, rate drift, and billing disputes with locked snapshots.",
+    "image": "assets/images/projects/hms-saas.png",
+    "imageAlt": "HMS Multi-Tenant Hospitality SaaS pricing dashboard showcase",
+    "tech": [
+      ".NET 10",
+      "Next.js 15",
+      "SQL Server",
+      "Clean Architecture"
+    ],
+    "actions": [
+      {
+        "label": "Architecture Details",
+        "action": "case",
+        "primary": true
+      }
+    ],
+    "caseStudy": {
+      "category": "Enterprise Multi-Tenant SaaS · Clean Architecture (iTechPro)",
+      "problem": "Mid-market hotels (15–150 rooms) running on fragmented Excel sheets and manual messaging face peak overbooking, rate tampering, and check-out billing disputes.",
+      "approach": "Built inside iTechPro's Clean Architecture (.NET 10 Domain / Application / Infrastructure / API + EF Core + SQL Server + Architecture/Unit Tests) and Next.js 15 HMCV frontend with strict TenantId isolation across 62 tables. Owned Group D (Financial Pricing Engine): modeling RatePlan, RoomTypeRatePlan, date-bounded SeasonOverride with automatic overlap detection & min_stay constraints, decimal-precision ExchangeRate matrices, and PricingService itemized per-night quotes.",
+      "outcome": "Eliminated static mutable room counters and rate drift via concurrency-safe live availability queries, Price Freeze Snapshots (ReservationNight), and legally immutable check-out invoices (adjustments via audited Settlement Notes only). Scope note: proprietary company codebase is private; presented strictly as an architectural case study summarizing design patterns and domain ownership.",
+      "links": [
+        {
+          "label": "Discuss Architecture on LinkedIn",
+          "url": "https://www.linkedin.com/in/mostafa-eltaweel/",
+          "external": true,
+          "primary": true
+        }
+      ],
+      "pitch": {
+        "hook": "A single pricing conflict or overbooking error costs a hotel revenue, refunds, and guest trust.",
+        "problem": "Mid-market hotels running on Excel sheets and scattered messages lose margin to rate drift, overlapping seasonal rules, currency rounding bugs, and check-out billing disputes.",
+        "solution": "Engineered the Group D Financial Pricing Engine inside a 62-table multi-tenant .NET 10 & Next.js 15 SaaS: date-bounded seasonal overrides, decimal exchange rates, live availability queries, and immutable checkout snapshots.",
+        "value": "Protects per-room revenue integrity, stops costly billing disputes, and supports scalable multi-hotel SaaS subscriptions with audit-ready financial records.",
+        "cta": "Review the architecture summary here, or message me on WhatsApp/LinkedIn to design clean pricing & multi-tenant SaaS workflows for your platform."
+      }
+    },
+    "ar": {
+      "eyebrow": "SaaS للشركات · iTechPro",
+      "impactBadge": "62 جدول · متعدد الفنادق",
+      "title": "نظام HMS لإدارة الفنادق (محرك التسعير)",
+      "summary": "تصميم نواة التسعير المالي داخل منصة SaaS متعددة الفنادق — لمنع الحجز الزائد وانجراف الأسعار ونزاعات الفواتير عبر لقطات سعرية مقفولة.",
+      "category": "منصة SaaS متعددة المستأجرين · Clean Architecture (iTechPro)",
+      "outcome": "تم إلغاء عدادات الغرف الثابتة وانجراف الأسعار عبر استعلامات توفر حية آمنة تزامنياً، ولقطات تجميد الأسعار (ReservationNight)، وفواتير مغادرة غير قابلة للتعديل (التسويات عبر مذكرات تدقيق فقط). حدود النطاق: كود الشركة خاص؛ يُعرض كدراسة معمارية تلخّص الأنماط ونطاق الملكية.",
+      "pitch": {
+        "hook": "تعارض تسعير واحد أو خطأ حجز زائد يكلّف الفندق إيرادات ومرتجعات وثقة النزلاء.",
+        "problem": "الفنادق المتوسطة التي تعتمد على Excel والرسائل المتفرقة تخسر هامش ربحها بسبب تضارب المواسم وأخطاء تقريب العملات ونزاعات المغادرة.",
+        "solution": "قيادة محرك التسعير المالي (Group D) داخل منصة SaaS بـ 62 جدولاً (.NET 10 وNext.js 15): قواعد موسمية محددة التواريخ، أسعار صرف عشرية دقيقة، توفر حي، ولقطات فواتير غير قابلة للتغيير.",
+        "value": "يحمي إيراد كل غرفة ويمنع نزاعات الفواتير المكلفة، ويدعم التوسع في اشتراكات SaaS لعدة فنادق بسجلات مالية جاهزة للتدقيق.",
+        "cta": "اطّلع على ملخص المعمارية هنا، أو راسلني على واتساب أو لينكدإن لتصميم أنظمة تسعير وSaaS دقيقة لمنصتك."
+      }
+    }
+  },
+  {
+    "id": "hotel-booking",
+    "visible": true,
+    "tier": "enterprise",
+    "featured": false,
+    "eyebrow": "AI Analytics · Video Demo",
+    "impactBadge": "119,390 Bookings Audited",
+    "title": "Hotel Diagnostics & LangChain AI Agent",
+    "summary": "Turns 119k+ hotel reservations into clear cancellation diagnostics and natural-language Q&A to help managers set smarter deposit policies.",
+    "image": "assets/images/projects/hotel-booking-diagnostics.jpg",
+    "imageAlt": "Hotel Booking Diagnostics Power BI Dashboard",
+    "video": "assets/videos/hotel-booking-diagnostics.mp4",
+    "tech": [
+      "LangChain",
+      "Gemini API",
+      "SQL Server",
+      "Power BI"
+    ],
+    "actions": [
+      {
+        "label": "Watch Video",
+        "action": "video",
+        "videoSrc": "assets/videos/hotel-booking-diagnostics.mp4",
+        "primary": true
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/mostafaeltaweel/hotel-booking-analytics",
+        "external": true
+      },
+      {
+        "label": "Details",
+        "action": "case"
+      }
+    ],
+    "caseStudy": {
+      "category": "LangChain Agent · Hospitality BI Diagnostics",
+      "problem": "High cancellation volatility across 119k+ reservations distorted operational forecasting, staffing, and perishable room revenue.",
+      "approach": "Audited and cleaned 119,390 booking records using SQL Server CTEs and lead-time risk bucketing. Built a multi-page Power BI dashboard with DAX time-intelligence and integrated a LangChain exploratory DataFrame agent powered by Google Gemini (configurable via GEMINI_MODEL) for natural-language interrogation of booking tables.",
+      "outcome": "Revealed elevated cancellation exposure past 90-day lead windows and OTA non-refundable deposit anomalies, supporting data-backed deposit policy adjustments. Scope note: historical public hospitality benchmark dataset; conversational agent should run in read-only sandboxed environments for enterprise deployment.",
+      "links": [
+        {
+          "label": "Watch Video Walkthrough",
+          "action": "video",
+          "videoSrc": "assets/videos/hotel-booking-diagnostics.mp4",
+          "primary": true
+        },
+        {
+          "label": "GitHub Repository",
+          "url": "https://github.com/mostafaeltaweel/hotel-booking-analytics",
+          "external": true
+        }
+      ],
+      "pitch": {
+        "hook": "Hidden booking cancellations quietly erase profit and disrupt staffing every season.",
+        "problem": "Managers staring at 119,000+ raw reservation rows struggle to spot which lead windows and channels drive costly last-minute cancellations.",
+        "solution": "Combined SQL Server risk diagnostics, a multi-page Power BI executive dashboard, and a LangChain + Gemini DataFrame agent so managers can query booking tables in plain English.",
+        "value": "Pinpoints high-risk 90+ day lead windows and OTA deposit gaps — letting leadership tighten deposit rules, stabilize occupancy forecasts, and protect room revenue.",
+        "cta": "Watch the video walkthrough above, or message me to add conversational AI analytics on top of your SQL or BI reports."
+      }
+    },
+    "ar": {
+      "eyebrow": "تحليلات AI · عرض فيديو",
+      "impactBadge": "تحليل 119,390 حجزاً",
+      "title": "تحليلات حجوزات الفنادق ووكيل LangChain",
+      "summary": "يحوّل أكثر من 119 ألف حجز فندقي إلى تشخيص واضح للإلغاءات واستعلامات بلغة طبيعية لمساعدة المديرين في ضبط سياسات العربون.",
+      "category": "وكيل LangChain · ذكاء أعمال للضيافة",
+      "outcome": "كشف ارتفاع مخاطر الإلغاء بعد نافذة حجز 90 يوماً وشذوذ ودائع قنوات OTA غير المستردة، مما يدعم قرارات سياسة العربون بالبيانات. حدود النطاق: مجموعة بيانات معيارية تاريخية؛ يُنصح بتشغيل الوكيل في بيئة قراءة فقط معزولة للإنتاج.",
+      "pitch": {
+        "hook": "الإلغاءات الخفية تلتهم الأرباح وتربك جداول التشغيل في كل موسم.",
+        "problem": "المديرون الذين يراجعون 119,000+ صف حجز خام يجدون صعوبة في تحديد القنوات ونوافذ الوقت التي تسبب أغلب الإلغاءات المكلفة.",
+        "solution": "الدمج بين تشخيصات SQL Server ولوحة Power BI تنفيذية متعددة الصفحات ووكيل LangChain + Gemini يسمح بطرح الأسئلة على جداول الحجوزات بلغة طبيعية بسيطة.",
+        "value": "يرصد بدقة نوافذ الحجز عالية الخطورة (>90 يوماً) وثغرات ودائع منصات الحجز — مما يتيح للإدارة تشديد سياسة العربون واستقرار الإشغال وحماية إيراد الغرف.",
+        "cta": "شاهد الشرح بالفيديو، أو راسلني لإضافة تحليلات ذكاء اصطناعي تفاعلية فوق قواعد SQL وتقارير BI الخاصة بك."
+      }
+    }
+  },
+  {
+    "id": "cardstudio-90x50",
+    "visible": true,
+    "tier": "enterprise",
+    "featured": false,
+    "eyebrow": "Product Engineering · Print Tool",
+    "impactBadge": "300 DPI · Offline QR PDF",
+    "title": "CardStudio 90×50 — Business Card Studio",
+    "summary": "Zero-build web tool that lets teams design double-sided 90×50mm business cards with auto-cropped art, drag-and-drop QR codes, and print-ready PDF export.",
+    "image": "assets/images/projects/cardstudio-90x50.png",
+    "imageAlt": "CardStudio 90x50 luxury business cards showcase",
+    "tech": [
+      "ES6 Modules",
+      "300 DPI Canvas",
+      "Offline QR",
+      "jsPDF"
+    ],
+    "actions": [
+      {
+        "label": "Live Demo ↗",
+        "url": "https://543976a8.card-5pf.pages.dev/",
+        "primary": true,
+        "external": true
+      },
+      {
+        "label": "Details",
+        "action": "case"
+      }
+    ],
+    "caseStudy": {
+      "category": "Product Engineering · Precision Print Graphics Tool",
+      "problem": "Non-designers preparing double-sided 90×50mm business cards regularly ruin print batches with stretched images, misplaced QR codes, or logos clipped by guillotine cutters.",
+      "approach": "Engineered a zero-build modular ES6 application (CardProject state schema, CanvasRenderer, QRManager, standalone offline Reed-Solomon qr-engine.js, PDFExporter, i18n RTL controller). Uses exact ISO 300 DPI pixel mapping (1063×591px), aspect-ratio-preserving cover/fit math, normalized percentage coordinates for screen-to-PDF parity, toggleable 3mm safe-cut overlay (excluded from export), and 2-page jsPDF output.",
+      "outcome": "Ships directly on Cloudflare Pages with zero npm build overhead and an automated unit/integration test suite (test/test-card-studio.js). Scope note: client-side browser tool with extensible V2/V3 JSON schema ready for vector layers, vCard QR, and bulk CSV merge.",
+      "links": [
+        {
+          "label": "Launch Live App",
+          "url": "https://543976a8.card-5pf.pages.dev/",
+          "external": true,
+          "primary": true
+        },
+        {
+          "label": "Explore GitHub Profile",
+          "url": "https://github.com/mostafaeltaweel",
+          "external": true
+        }
+      ],
+      "pitch": {
+        "hook": "Turn every misprinted business card batch into instant, pixel-accurate 300 DPI PDFs in the browser.",
+        "problem": "Teams routinely waste print budgets on stretched photos, clipped logos outside safe zones, and broken QR codes created in non-print tools.",
+        "solution": "A zero-build modular ES6 web studio with exact ISO 90×50mm 300 DPI mapping, auto-crop math, standalone offline Reed-Solomon QR generation, and 2-page print-ready jsPDF export.",
+        "value": "Eliminates repetitive designer rounds and reprint costs — and easily monetizes as a self-serve B2B print-shop ordering portal, team brand kit, or bulk CSV badge generator.",
+        "cta": "Try the live Cloudflare app yourself, or message me to turn this engine into a revenue-generating branded studio for your print business."
+      }
+    },
+    "ar": {
+      "eyebrow": "هندسة منتجات · أداة طباعة",
+      "impactBadge": "300 DPI · QR أوفلاين PDF",
+      "title": "CardStudio 90×50 — استوديو كروت العمل",
+      "summary": "أداة ويب بدون عملية build تتيح للفرق تصميم كروت عمل وش وضهر بمقاس 90×50 مم مع قص تلقائي وQR أوفلاين وتصدير PDF جاهز للطباعة.",
+      "category": "هندسة المنتجات · أداة تصميم طباعة دقيقة",
+      "outcome": "تعمل مباشرة على Cloudflare Pages بدون تعقيد build ومع حزمة اختبارات وحدة وتكامل. حدود النطاق: أداة متصفح من جهة العميل بمخطط JSON مرن جاهز للتوسع إلى طبقات Vector وvCard QR والدمج الجماعي عبر CSV.",
+      "pitch": {
+        "hook": "حوّل كل دفعة كروت عمل كانت تضيع بسبب أخطاء الطباعة إلى ملف PDF دقيق 300 DPI في ثوانٍ من المتصفح.",
+        "problem": "تهدر الفرق ميزانيات الطباعة بسبب الصور الممطوطة أو الشعارات المقصوصة خارج حدود الأمان أو أكواد QR المعطلة.",
+        "solution": "استوديو ويب معياري (ES6) بقياس ISO 90×50mm دقيق عند 300 DPI، قص تلقائي يحافظ على الأبعاد، توليد QR مستقل أوفلاين (Reed-Solomon)، وتصدير PDF من صفحتين جاهز للمطبعة.",
+        "value": "يلغي جولات التصميم المتكررة وتكاليف إعادة الطباعة — وجاهز للتسييل كبوابة خدمة ذاتية للمطابع أو منصة هوية بصرية للشركات أو مولّد بطاقات جماعي بملفات CSV.",
+        "cta": "جرّب التطبيق الحي على Cloudflare الآن، أو راسلني لتحويل المحرك إلى أداة مولّدة للإيرادات باسم مطبعتك أو شركتك."
+      }
+    }
+  },
+  {
+    "id": "powerbi-survey",
+    "visible": true,
+    "tier": "enterprise",
+    "featured": false,
+    "eyebrow": "Executive BI · Video Demo",
+    "impactBadge": "630+ Survey Responses",
+    "title": "Data Professional Global Survey Analytics",
+    "summary": "Interactive Power BI dashboard turning 630+ global practitioner responses into clear salary benchmarks, tool adoption trends, and role satisfaction drivers.",
+    "image": "assets/images/projects/powerbi-survey.jpg",
+    "imageAlt": "Data Professional Global Survey Analytics Power BI Dashboard",
+    "video": "assets/videos/powerbi-survey-demo.mp4",
+    "tech": [
+      "Power BI PL-300",
+      "DAX",
+      "Salary Benchmarking"
+    ],
+    "actions": [
+      {
+        "label": "Watch Video",
+        "action": "video",
+        "videoSrc": "assets/videos/powerbi-survey-demo.mp4",
+        "primary": true
+      },
+      {
+        "label": "Details",
+        "action": "case"
+      }
+    ],
+    "caseStudy": {
+      "category": "Business Intelligence & Market Insights (PL-300)",
+      "problem": "Understanding global salary distributions, tool adoption (Power BI vs Tableau vs Python), and career satisfaction across 630+ data professionals requires clean multidimensional filtering instead of raw spreadsheets.",
+      "approach": "Designed an interactive Power BI dashboard with normalized dimensions, dynamic DAX compensation measures, geographic satisfaction slices, and drill-through views packaged with a recorded video walkthrough.",
+      "outcome": "Surfaces regional salary patterns, preferred learning paths, and satisfaction drivers for analysts transitioning into senior roles. Scope note: public global practitioner benchmark survey (630+ responses); insights are directional market benchmarks rather than formal compensation audits.",
+      "links": [
+        {
+          "label": "Watch Video Walkthrough",
+          "action": "video",
+          "videoSrc": "assets/videos/powerbi-survey-demo.mp4",
+          "primary": true
+        }
+      ],
+      "pitch": {
+        "hook": "Hiring or retaining data talent without real salary and tool benchmarks leads to wasted budget and avoidable churn.",
+        "problem": "HR teams and hiring managers staring at raw survey spreadsheets miss which tools, regions, and role levels actually drive compensation and career satisfaction.",
+        "solution": "An interactive Power BI (PL-300) executive dashboard with dynamic DAX measures that slices 630+ global practitioner responses by role, country, tool stack, and satisfaction in seconds.",
+        "value": "Gives leadership faster compensation benchmarking, clearer upskilling priorities (Power BI vs Python vs SQL), and reusable BI storytelling templates that save hours of manual reporting every quarter.",
+        "cta": "Watch the full video walkthrough above, or message me on WhatsApp to build custom executive Power BI dashboards on top of your HR, sales, or operations data."
+      }
+    },
+    "ar": {
+      "eyebrow": "ذكاء أعمال تنفيذي · عرض فيديو",
+      "impactBadge": "تحليل 630+ استجابة عالمية",
+      "title": "تحليل استبيان محترفي البيانات العالمي",
+      "summary": "لوحة Power BI تفاعلية تحوّل أكثر من 630 استجابة لمحترفي البيانات حول العالم إلى مقارنات رواتب واضحة، اتجاهات أدوات، ومؤشرات رضا وظيفي.",
+      "category": "ذكاء الأعمال ورؤى السوق (PL-300)",
+      "outcome": "يُبرز أنماط الرواتب الإقليمية ومسارات الأدوات المفضلة ومحركات الرضا الوظيفي لمحللي البيانات عند الترقّي لمناصب أقدم. حدود النطاق: استبيان معياري عام (630+ مشارك)؛ النتائج مؤشرات سوقية إرشادية وليست تدقيق أجور رسمياً.",
+      "pitch": {
+        "hook": "توظيف أو استبقاء كفاءات البيانات بدون مقارنات رواتب وأدوات واضحة يؤدي إلى هدر الميزانية وزيادة دوران الموظفين.",
+        "problem": "فرق الموارد البشرية والمديرون يضيعون وقتاً طويلاً في ملفات Excel خام دون رؤية دقيقة حول الأدوات والمناطق والخبرات التي تقود الأجور والرضا الوظيفي.",
+        "solution": "لوحة Power BI تنفيذية (PL-300) بمقاييس DAX ديناميكية تحلل أكثر من 630 استجابة عالمية حسب المسمى الوظيفي والبلد والأدوات ومستوى الرضا خلال ثوانٍ.",
+        "value": "تمنح الإدارة قرارات أسرع في تسعير الرواتب، أولويات تدريب أوضح (Power BI مقابل Python وSQL)، وقالب تقارير تنفيذية يوفر ساعات من التحضير اليدوي كل ربع سنة.",
+        "cta": "شاهد الشرح بالفيديو أعلى الكارت، أو راسلني على واتساب لبناء لوحات Power BI تنفيذية مخصصة لبيانات الموارد البشرية أو المبيعات أو التشغيل."
+      }
+    }
+  },
+  {
+    "id": "rxhand-ai",
+    "visible": false,
+    "tier": "core",
+    "featured": false,
+    "eyebrow": "Healthcare AI · In Production Rebuild",
+    "impactBadge": "Training & Deploy Pending",
+    "title": "RxHand-AI: Prescription Recognition & Structuring",
+    "summary": "Open-vocabulary medical handwriting OCR pipeline currently being rebuilt in production-lab (Colab GPU training -> Render Docker API -> Vercel/Cloudflare UI).",
+    "image": "assets/images/projects/rxhand-ai.jpg",
+    "imageAlt": "RxHand-AI optical scanning concept",
+    "tech": [
+      "PyTorch",
+      "TrOCR",
+      "FastAPI",
+      "HITL"
+    ],
+    "actions": [
+      {
+        "label": "Details",
+        "action": "case",
+        "primary": true
+      }
+    ],
+    "caseStudy": {
+      "category": "Healthcare AI (Staged — Hidden Until Live Deployment)",
+      "problem": "Illegible handwritten medical prescriptions cause dispensing errors and delays.",
+      "approach": "Rebuilding from scratch in production-lab/rxhand-ai: dataset audit, Colab GPU TrOCR fine-tuning, FastAPI Docker inference API on Render, and web UI on Vercel/Cloudflare.",
+      "outcome": "Hidden from public site until real trained checkpoints, measured CER/WER metrics, and live URL are verified.",
+      "links": [
+        {
+          "label": "Explore GitHub Profile",
+          "url": "https://github.com/mostafaeltaweel",
+          "external": true,
+          "primary": true
+        }
+      ],
+      "pitch": {
+        "hook": "Handwritten prescriptions slow pharmacies down and increase avoidable dispensing mistakes.",
+        "problem": "Pharmacists manually decipher messy handwriting under time pressure without fast structured digital checks.",
+        "solution": "Currently being rebuilt from scratch in production-lab using fine-tuned TrOCR on Colab GPUs, FastAPI Docker serving, and human-in-the-loop review.",
+        "value": "Staged hidden until real measured CER/WER benchmarks and a live deployment URL are verified.",
+        "cta": "Check back once live benchmarks and production deployment are published."
+      }
+    },
+    "ar": {
+      "eyebrow": "ذكاء اصطناعي طبي · قيد إعادة البناء",
+      "impactBadge": "بانتظار التدريب والنشر",
+      "title": "RxHand-AI: قراءة وهيكلة الروشتات الطبية",
+      "summary": "مسار OCR للخطوط الطبية اليدوية قيد إعادة البناء الكاملة حالياً (تدريب Colab → واجهة FastAPI على Render → تطبيق ويب).",
+      "category": "ذكاء اصطناعي طبي (مخفي حتى الإطلاق الفعلي)",
+      "outcome": "مخفي عن الموقع العام حتى يتم التحقق من أوزان النموذج وقياسات CER/WER الفعلية ورابط التشغيل الحي.",
+      "pitch": {
+        "hook": "الروشتات المكتوبة بخط غير واضح تبطئ الصيدليات وترفع خطر أخطاء الصرف.",
+        "problem": "يضطر الصيادلة لفك رموز الخط اليدوي تحت ضغط الوقت دون أدوات تحقق رقمية منظمة.",
+        "solution": "قيد إعادة البناء من الصفر بضبط TrOCR على وحدات GPU في Colab وخدمة FastAPI مع مراجعة بشرية إلزامية.",
+        "value": "مخفي مؤقتاً حتى نشر قياسات دقة حقيقية ورابط إنتاج مباشر.",
+        "cta": "تابع تحديث المشروع فور نشر القياسات الفعلية ورابط التشغيل."
+      }
+    }
+  }
+]

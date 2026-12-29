@@ -1,0 +1,47 @@
+﻿# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+ehthumbs.db
+Thumbs.db
+[Dd]esktop.ini
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+
+# Private Local Consolidated Workspace (NEVER push to GitHub)
+_local/
+
+# Dependencies & Build Output
+node_modules/
+_site/
+.vercel/
+artifacts/
+output/
+tmp/
+temp/
+.cache/
+.playwright-mcp/
+config.json
+supabase/
+
+# Logs, Backups & Local Docs
+*.log
+*.bak
+*.tmp
+*.orig
+*.docx
+__pycache__/
+*.py[cod]

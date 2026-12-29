@@ -1,0 +1,339 @@
+{
+  "name": "Mostafa Eltaweel",
+  "fullName": "Mostafa Mohamed Eltaweel",
+  "headline": "AI Engineering | Agentic AI & LLMs | Python Automation | RAG",
+  "title": "Mostafa Eltaweel — AI Engineering | Agentic AI & LLMs | Python Automation | RAG",
+  "description": "Production AI assistants, RAG systems, Python & n8n automation, and enterprise software built by Mostafa Eltaweel — Microsoft PL-300 & Azure DP-900 Certified.",
+  "ogImage": "https://mostafaeltaweel.github.io/mostafa-eltaweel-portfolio/assets/images/projects/foodwise-ai.png",
+  "siteUrl": "https://mostafaeltaweel.github.io/mostafa-eltaweel-portfolio/",
+  "heroBio": "I build production <strong>AI assistants, automation pipelines, and data systems</strong> that save teams hours, prevent costly errors, and turn complex data into clear decisions.",
+  "heroMetrics": [
+    {
+      "value": "Production AI & RAG",
+      "label": "Agents · Python · FastAPI"
+    },
+    {
+      "value": "Microsoft Certified",
+      "label": "Power BI PL-300 & Azure DP-900"
+    },
+    {
+      "value": "Enterprise Ready",
+      "label": "Multi-Tenant SaaS & ERP Ops"
+    }
+  ],
+  "services": [
+    {
+      "icon": "layers",
+      "title": "AI Assistants & RAG Systems",
+      "summary": "Safe, grounded AI copilots that answer strictly from verified company data — zero guessing on prices, rules, or safety.",
+      "tags": [
+        "LangGraph",
+        "Hybrid RAG (pgvector)",
+        "Gemini & Groq",
+        "Eval Harnesses"
+      ]
+    },
+    {
+      "icon": "bolt",
+      "title": "Python & Workflow Automation",
+      "summary": "Turn hours of manual emails, leads, and data entry into reliable automated pipelines that finish in seconds.",
+      "tags": [
+        "Python 3.12",
+        "FastAPI",
+        "n8n Agents",
+        "Cloudflare Workers"
+      ]
+    },
+    {
+      "icon": "scale",
+      "title": "Enterprise SaaS, Cloud & BI",
+      "summary": "Production databases, pricing engines, and executive dashboards backed by real ERP troubleshooting and legal-grade rigor.",
+      "tags": [
+        "PostgreSQL RLS",
+        ".NET 10 SaaS",
+        "Power BI PL-300",
+        "Azure DP-900"
+      ]
+    }
+  ],
+  "contact": {
+    "email": "mostafa.eltaweel000@gmail.com",
+    "phone": "+20 111 261 1898",
+    "whatsapp": "https://wa.me/201112611898",
+    "whatsappPrefill": "https://wa.me/201112611898?text=Hello%20Mostafa,%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20discuss%20an%20AI%20Engineering%20opportunity.",
+    "linkedin": "https://www.linkedin.com/in/mostafa-eltaweel/",
+    "github": "https://github.com/mostafaeltaweel",
+    "resume": "assets/downloads/Mostafa-Eltaweel-Resume.pdf",
+    "location": "Giza, Egypt (On-site / Hybrid / Remote)"
+  },
+  "brand": {
+    "portrait": "assets/images/brand/portrait.png",
+    "logo": "assets/images/brand/logo-calligraphy-white.png"
+  },
+  "marquee": [
+    "LangGraph",
+    "Hybrid RAG (pgvector)",
+    "Python 3.12",
+    "FastAPI",
+    "Gemini & Groq LLMs",
+    "n8n Automation",
+    "Cloudflare Workers",
+    "PostgreSQL RLS",
+    ".NET 10 SaaS",
+    "Power BI PL-300 · DP-900"
+  ],
+  "experience": [
+    {
+      "role": "Applied AI Engineer Intern",
+      "company": "ITechPro-eg · Cairo, Egypt",
+      "period": "Sep 2026 — Dec 2026",
+      "bullets": [
+        "Built structured LLM prompts, JSON/Pydantic pipelines, and Python/n8n automations that cut repetitive manual work.",
+        "Owned the Group D Financial Pricing Engine for HMS (62-table .NET 10 & Next.js 15 multi-tenant SaaS): seasonal rules, decimal currency rates, price-freeze snapshots, and immutable invoices."
+      ]
+    },
+    {
+      "role": "Applied AI & Data Analysis Specialist",
+      "company": "Digilians · MCIT & Military Technical College",
+      "period": "Oct 2025 — Aug 2026 (11 mos)",
+      "bullets": [
+        "Shipped PyTorch ML & Computer Vision apps, SQL Server pipelines, and Power BI dashboards inside high-discipline team sprints.",
+        "Earned Microsoft PL-300 & Azure DP-900 and presented technical walkthroughs in English to reviewers."
+      ]
+    },
+    {
+      "role": "ERP Technical Support Specialist",
+      "company": "DewanSoft · Giza, Egypt",
+      "period": "Jan 2025 — Sep 2025 (9 mos)",
+      "bullets": [
+        "Solved 10–20 daily live ERP cases across invoicing, SQL data, permissions, and Egyptian Tax Authority e-invoice APIs.",
+        "Translated recurring issues into clear engineering Change Requests (CRs) and verified post-release fixes."
+      ]
+    },
+    {
+      "role": "Bachelor of Laws (LL.B.)",
+      "company": "Faculty of Law — Cairo University",
+      "period": "Sep 2019 — Jul 2022",
+      "bullets": [
+        "Trained in formal evidence analysis and regulatory compliance — applied directly to AI grounding, testing, and data integrity."
+      ]
+    }
+  ],
+  "credentials": [
+    {
+      "title": "Microsoft Certified: Power BI Data Analyst Associate (PL-300)",
+      "issuer": "Microsoft · Issued Jul 2026",
+      "badge": "Verify Official Credential ↗",
+      "logo": "assets/images/logos/microsoft-logo.png",
+      "logoAlt": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/users/mostafamohamedeltaweel-0210/credentials/b5d4c2c72a13d32"
+    },
+    {
+      "title": "Microsoft Certified: Azure Data Fundamentals (DP-900)",
+      "issuer": "Microsoft · Cloud Data & Analytics",
+      "badge": "Verify Official Credential ↗",
+      "logo": "assets/images/logos/microsoft-logo.png",
+      "logoAlt": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/users/mostafamohamedeltaweel-0210/credentials/certification/azure-data-fundamentals?tab=credentials-tab"
+    },
+    {
+      "title": "Google Data Analytics Professional Certificate",
+      "issuer": "Google · Coursera",
+      "badge": "Verify Official Credential ↗",
+      "logo": "assets/images/logos/google-logo.png",
+      "logoAlt": "Google",
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/XMKR1FA09WQD"
+    },
+    {
+      "title": "Machine Learning with Python",
+      "issuer": "IBM · Coursera",
+      "badge": "Verify Official Credential ↗",
+      "logo": "assets/images/logos/ibm-logo.png",
+      "logoAlt": "IBM",
+      "url": "https://www.coursera.org/account/accomplishments/verify/2UABLVCGZBDC"
+    },
+    {
+      "title": "Applied AI & Data Analysis Diploma",
+      "issuer": "Digilians · MCIT & MTC",
+      "badge": "11 Months Intensive · Oct 2025 – Aug 2026",
+      "logo": "assets/images/logos/digilians-logo.png",
+      "logoAlt": "Digilians"
+    },
+    {
+      "title": "Bachelor of Laws (LL.B.)",
+      "issuer": "Cairo University · 2019 – 2022",
+      "badge": "Analytical Logic & Compliance",
+      "isDegree": true
+    }
+  ],
+  "ar": {
+    "name": "مصطفى الطويل",
+    "headline": "هندسة الذكاء الاصطناعي | الوكلاء الأذكياء وLLMs | أتمتة Python | RAG",
+    "heroGreeting": "أهلاً بك، أنا",
+    "heroBio": "أبني <strong>مساعدي ذكاء اصطناعي وأنظمة أتمتة وقواعد بيانات جاهزة للإنتاج</strong> توفّر وقت الفرق، تمنع الأخطاء المكلفة، وتحوّل البيانات المعقدة إلى قرارات واضحة.",
+    "heroMetrics": [
+      {
+        "value": "ذكاء اصطناعي إنتاجي وRAG",
+        "label": "وكلاء أذكياء · Python · FastAPI"
+      },
+      {
+        "value": "معتمد من Microsoft",
+        "label": "Power BI PL-300 وAzure DP-900"
+      },
+      {
+        "value": "جاهز لأنظمة الشركات",
+        "label": "SaaS متعدد المستأجرين وعمليات ERP"
+      }
+    ],
+    "services": [
+      {
+        "title": "مساعدون أذكياء وأنظمة RAG",
+        "summary": "مساعدو AI آمنون يجيبون بدقة من بيانات شركتك الموثّقة فقط — بدون تخمين في الأسعار أو القواعد أو السلامة."
+      },
+      {
+        "title": "أتمتة Python وسير العمل",
+        "summary": "تحويل ساعات من مراجعة الإيميلات والطلبات وإدخال البيانات إلى مسارات مؤتمتة تنجز العمل في ثوانٍ."
+      },
+      {
+        "title": "أنظمة SaaS والسحابة وتحليل البيانات",
+        "summary": "قواعد بيانات إنتاجية، محركات تسعير، ولوحات تقارير تنفيذية مدعومة بخبرة حقيقية في دعم أنظمة ERP ودقة قانونية."
+      }
+    ],
+    "experience": [
+      {
+        "role": "متدرب هندسة ذكاء اصطناعي تطبيقي",
+        "company": "ITechPro-eg · القاهرة، مصر",
+        "period": "سبتمبر 2026 — ديسمبر 2026",
+        "bullets": [
+          "بناء أوامر LLM مهيكلة ومسارات JSON/Pydantic وأتمتة Python/n8n قلّلت العمل اليدوي المتكرر.",
+          "قيادة محرك التسعير المالي (Group D) لنظام HMS (منصة SaaS متعددة الفنادق بـ 62 جدول بـ .NET 10 وNext.js 15): قواعد موسمية، تحويل عملات دقيق، تثبيت أسعار الحجوزات، وفواتير غير قابلة للتعديل."
+        ]
+      },
+      {
+        "role": "متخصص ذكاء اصطناعي تطبيقي وتحليل بيانات",
+        "company": "Digilians · وزارة الاتصالات والكلية الفنية العسكرية",
+        "period": "أكتوبر 2025 — أغسطس 2026 (11 شهر)",
+        "bullets": [
+          "تسليم تطبيقات تعلّم آلي ورؤية حاسوبية بـ PyTorch ومسارات SQL Server ولوحات Power BI ضمن سبرينتات عملية صارمة.",
+          "الحصول على شهادتي Microsoft PL-300 وAzure DP-900 وتقديم العروض الفنية باللغة الإنجليزية أمام المراجعين."
+        ]
+      },
+      {
+        "role": "أخصائي دعم فني لأنظمة ERP",
+        "company": "DewanSoft · الجيزة، مصر",
+        "period": "يناير 2025 — سبتمبر 2025 (9 أشهر)",
+        "bullets": [
+          "حل 10–20 حالة دعم يومية حية في الفواتير وبيانات SQL والصلاحيات وواجهات الفاتورة الإلكترونية لمصلحة الضرائب.",
+          "تحويل المشكلات المتكررة إلى طلبات تغيير هندسية واضحة (CRs) والتحقق من الإصلاحات بعد الإطلاق."
+        ]
+      },
+      {
+        "role": "ليسانس الحقوق (LL.B.)",
+        "company": "كلية الحقوق — جامعة القاهرة",
+        "period": "سبتمبر 2019 — يوليو 2022",
+        "bullets": [
+          "تأهيل في تحليل الأدلة المنطقي والامتثال التنظيمي — يتم تطبيقه مباشرة في التحقق من مخرجات الذكاء الاصطناعي وسلامة البيانات."
+        ]
+      }
+    ],
+    "credentials": [
+      {
+        "title": "شهادة Microsoft المعتمدة: محلل بيانات Power BI (PL-300)",
+        "issuer": "Microsoft · صدرت يوليو 2026",
+        "badge": "التحقق من الشهادة الرسمية ↗"
+      },
+      {
+        "title": "شهادة Microsoft المعتمدة: أساسيات بيانات Azure (DP-900)",
+        "issuer": "Microsoft · بيانات السحابة والتحليلات",
+        "badge": "التحقق من الشهادة الرسمية ↗"
+      },
+      {
+        "title": "شهادة Google الاحترافية في تحليل البيانات",
+        "issuer": "Google · Coursera",
+        "badge": "التحقق من الشهادة الرسمية ↗"
+      },
+      {
+        "title": "تعلّم الآلة باستخدام Python",
+        "issuer": "IBM · Coursera",
+        "badge": "التحقق من الشهادة الرسمية ↗"
+      },
+      {
+        "title": "دبلومة الذكاء الاصطناعي التطبيقي وتحليل البيانات",
+        "issuer": "Digilians · MCIT & MTC",
+        "badge": "11 شهراً مكثفة · أكتوبر 2025 – أغسطس 2026"
+      },
+      {
+        "title": "ليسانس الحقوق (LL.B.)",
+        "issuer": "جامعة القاهرة · 2019 – 2022",
+        "badge": "التفكير التحليلي والامتثال"
+      }
+    ],
+    "ui": {
+      "skipLink": "الانتقال إلى المشاريع",
+      "navServices": "الخدمات",
+      "navProjects": "منتجات AI",
+      "navEnterprise": "SaaS وBI",
+      "navExperience": "الخبرة",
+      "navCredentials": "الشهادات",
+      "navResume": "السيرة الذاتية (PDF)",
+      "navWhatsapp": "واتساب",
+      "heroViewWork": "استعرض المشاريع الحية",
+      "heroDownloadCv": "تحميل السيرة الذاتية",
+      "socialEmail": "الإيميل",
+      "socialWhatsapp": "واتساب",
+      "socialLinkedin": "لينكدإن",
+      "socialGithub": "جيت هب",
+      "servicesTag": "القيمة للأعمال",
+      "servicesTitle": "ماذا أبني لفرق العمل والشركات",
+      "servicesDesc": "أنظمة واضحة وموثوقة مصممة لمستخدمين حقيقيين — وليست مجرد عروض تجريبية هشة.",
+      "projectsTag": "أبرز أعمال AI",
+      "projectsTitle": "منتجات الذكاء الاصطناعي والأتمتة الحية",
+      "projectsDesc": "اضغط على أي رابط مباشر لتجربة المشروع بنفسك، أو افتح <strong>التفاصيل</strong> لمعرفة العائد التجاري والمعمارية.",
+      "filterAll": "كل أعمال AI (5)",
+      "filterAgentic": "الوكلاء الأذكياء وRAG",
+      "filterCv": "التعلم العميق والرؤية",
+      "enterpriseTag": "العمق الإنتاجي",
+      "enterpriseTitle": "أنظمة SaaS للشركات والتحليلات والمنتجات",
+      "enterpriseDesc": "خبرة فعلية في هندسة البرمجيات وتصميم قواعد البيانات وتقارير BI المعتمدة من Microsoft.",
+      "expTag": "المسار المهني",
+      "expTitle": "الخبرة والشهادات المعتمدة",
+      "expDesc": "هندسة ذكاء اصطناعي، أنظمة SaaS متعددة المستأجرين، دعم ERP، وشهادات رسمية من Microsoft وGoogle وIBM.",
+      "eduHeading": "الشهادات والرخص والتعليم",
+      "contactTag": "لنتواصل",
+      "contactTitle": "هل تبحث عن مهندس AI ينجز حلولاً حقيقية؟",
+      "contactDesc": "متاح لفرص <strong>هندسة الذكاء الاصطناعي، Agentic AI، RAG، وأتمتة Python</strong> — الجيزة، مصر (في المقر / هجين / عن بُعد).",
+      "contactWhatsapp": "تواصل عبر واتساب",
+      "footerCopy": "© 2026 مصطفى الطويل — هندسة الذكاء الاصطناعي | الوكلاء الأذكياء وLLMs | أتمتة Python | RAG.",
+      "pitchHook": "Hook · شد الانتباه",
+      "pitchProblem": "01 · المشكلة (Problem)",
+      "pitchSolution": "02 · الحل (Solution)",
+      "pitchValue": "03 · القيمة التجارية وكيف يحقق عائداً (Value)",
+      "pitchCta": "04 · الخطوة التالية (CTA)",
+      "pitchProof": "الأرقام الموثّقة وحدود النطاق",
+      "discussWhatsapp": "ناقش مشروعاً مشابهاً (واتساب) ↗",
+      "fullDemoHud": "▶ العرض الكامل",
+      "buttonLabels": {
+        "Live Demo ↗": "تجربة لايف ↗",
+        "GitHub": "جيت هب",
+        "GitHub ↗": "جيت هب ↗",
+        "Details": "التفاصيل",
+        "Full Video": "الفيديو الكامل",
+        "Watch Video": "مشاهدة الفيديو",
+        "Architecture Details": "تفاصيل المعمارية",
+        "Download .pbix": "تحميل .pbix",
+        "Launch Live App": "افتح التطبيق لايف",
+        "Launch Live Cloudflare App": "افتح تطبيق Cloudflare",
+        "Launch Live Streamlit App": "افتح تطبيق Streamlit",
+        "GitHub Repository": "مستودع GitHub",
+        "API Health Check": "فحص حالة الـ API",
+        "Download Workflow Pack (.zip)": "تحميل حزمة الأتمتة (.zip)",
+        "Watch Video Walkthrough": "مشاهدة الشرح بالفيديو",
+        "Watch Full Demo Video": "مشاهدة الفيديو الكامل",
+        "Discuss Architecture on LinkedIn": "ناقش المعمارية على لينكدإن",
+        "Explore GitHub Profile": "استعراض حساب GitHub",
+        "Download Power BI (.pbix)": "تحميل ملف Power BI (.pbix)",
+        "View Dashboard Snapshot": "عرض صورة لوحة البيانات"
+      }
+    }
+  }
+}
